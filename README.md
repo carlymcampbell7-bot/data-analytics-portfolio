@@ -34,4 +34,4 @@ Planned analysis of national survey data on child health and family well-being u
 carlymcampbell7@gmail.com
 
 
-[LinkedIn profile](www.linkedin.com/in/carly-campbell-723609258)
+[LinkedIn profile](https://www.linkedin.com/in/carly-campbell333)
